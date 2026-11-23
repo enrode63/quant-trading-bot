@@ -101,11 +101,6 @@
     "stop_price": 106.73,
     "entry_date": "2026-10-12"
   },
-  "BLK": {
-    "entry_price": 1073.79,
-    "stop_price": 1031.44,
-    "entry_date": "2026-10-15"
-  },
   "LMT": {
     "entry_price": 552.09,
     "stop_price": 532.41,
@@ -131,19 +126,14 @@
     "stop_price": 334.89,
     "entry_date": "2026-11-05"
   },
-  "AMZN": {
-    "entry_price": 266.03,
-    "stop_price": 249.33,
-    "entry_date": "2026-11-05"
-  },
   "TMUS": {
     "entry_price": 168.71,
     "stop_price": 155.65,
     "entry_date": "2026-11-10"
   },
-  "AVGO": {
-    "entry_price": 345.22,
-    "stop_price": 310.65,
-    "entry_date": "2026-11-12"
+  "T": {
+    "entry_price": 22.31,
+    "stop_price": 21.4,
+    "entry_date": "2026-11-23"
   }
 }
