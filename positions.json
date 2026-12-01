@@ -135,5 +135,20 @@
     "entry_price": 22.31,
     "stop_price": 21.4,
     "entry_date": "2026-11-23"
+  },
+  "META": {
+    "entry_price": 647.36,
+    "stop_price": 600.28,
+    "entry_date": "2026-12-01"
+  },
+  "TSLA": {
+    "entry_price": 419.15,
+    "stop_price": 379.92,
+    "entry_date": "2026-12-01"
+  },
+  "NET": {
+    "entry_price": 335.37,
+    "stop_price": 291.44,
+    "entry_date": "2026-12-01"
   }
 }
