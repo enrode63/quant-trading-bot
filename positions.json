@@ -150,5 +150,10 @@
     "entry_price": 335.37,
     "stop_price": 291.44,
     "entry_date": "2026-12-01"
+  },
+  "PLTR": {
+    "entry_price": 183.84,
+    "stop_price": 164.84,
+    "entry_date": "2026-12-02"
   }
 }
