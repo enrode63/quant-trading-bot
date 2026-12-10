@@ -126,11 +126,6 @@
     "stop_price": 334.89,
     "entry_date": "2026-11-05"
   },
-  "TMUS": {
-    "entry_price": 168.71,
-    "stop_price": 155.65,
-    "entry_date": "2026-11-10"
-  },
   "T": {
     "entry_price": 22.31,
     "stop_price": 21.4,
