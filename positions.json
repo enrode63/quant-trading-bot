@@ -91,11 +91,6 @@
     "entry_price": 193.18,
     "entry_date": "2026-07-02"
   },
-  "COST": {
-    "entry_price": 935.68,
-    "stop_price": 906.6,
-    "entry_date": "2026-10-07"
-  },
   "WMT": {
     "entry_price": 111.35,
     "stop_price": 106.73,
@@ -120,11 +115,6 @@
     "entry_price": 593.44,
     "stop_price": 550.08,
     "entry_date": "2026-11-02"
-  },
-  "AAPL": {
-    "entry_price": 349.51,
-    "stop_price": 334.89,
-    "entry_date": "2026-11-05"
   },
   "T": {
     "entry_price": 22.31,
