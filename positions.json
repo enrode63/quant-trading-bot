@@ -91,11 +91,6 @@
     "entry_price": 193.18,
     "entry_date": "2026-07-02"
   },
-  "WMT": {
-    "entry_price": 111.35,
-    "stop_price": 106.73,
-    "entry_date": "2026-10-12"
-  },
   "LMT": {
     "entry_price": 552.09,
     "stop_price": 532.41,
