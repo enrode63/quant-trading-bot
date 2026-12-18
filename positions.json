@@ -125,5 +125,15 @@
     "entry_price": 183.84,
     "stop_price": 164.84,
     "entry_date": "2026-12-02"
+  },
+  "AVGO": {
+    "entry_price": 389.05,
+    "stop_price": 354.11,
+    "entry_date": "2026-12-18"
+  },
+  "ORCL": {
+    "entry_price": 120.01,
+    "stop_price": 107.77,
+    "entry_date": "2026-12-18"
   }
 }
